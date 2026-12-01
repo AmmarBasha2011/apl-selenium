@@ -1,0 +1,20 @@
+{
+  "name": "selenium",
+  "package": "selenium",
+  "version": "1.0.0",
+  "title": "مكتبة selenium — أتمتة المتصفح للغة APL",
+  "description": "أتمتة المتصفح. كلمات عربية للغة APL تلف حزمة selenium.",
+  "entry": "selenium_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "selenium"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "selenium"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-selenium"
+}
